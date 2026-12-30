@@ -3711,10 +3711,10 @@
       "minecraft": "1.21.1",
       "loader": "Fabric",
       "loaderVersion": "0.19.5",
-      "revision": "1.0.0",
+      "revision": "1.2.0",
       "theme": "meadow",
       "tag": "Aventura",
-      "server": "",
+      "server": "laurel-curl.tun.ply.gg",
       "allowOffline": true,
       "featured": false,
       "template": false,
@@ -3727,7 +3727,7 @@
       "creatorName": "alexcraftxd_yt",
       "accent": "#8bdf48",
       "recommendedMemory": 0,
-      "updateNote": "",
+      "updateNote": "Apexmon 0.4.0 y Simple Voice Chat 2.6.22. Se actualizaron los ajustes de apertura y del teléfono.",
       "manualMods": [],
       "files": [
         {
@@ -3780,15 +3780,15 @@
         },
         {
           "path": "config/apexmon/opening.json",
-          "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-c65d1e37e15ee4ad710d-r2/5a700e4d9d6c3f51331b847a4cfbea2d3581be3eebf4e7240ac87b137d0ed21f.json",
-          "sha256": "5a700e4d9d6c3f51331b847a4cfbea2d3581be3eebf4e7240ac87b137d0ed21f",
-          "size": 313
+          "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-ac68f28d3cd12c975bf4/02cc246f8869091dec41e33fe7687a6183713b8337508d0c94dde97de09d428e.json",
+          "sha256": "02cc246f8869091dec41e33fe7687a6183713b8337508d0c94dde97de09d428e",
+          "size": 331
         },
         {
           "path": "config/apexmon/phone.json",
-          "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-c65d1e37e15ee4ad710d-r2/cf9483d37f51a2b76edc11959b70c08e110c2a6783bf9e28fdb1a8594cf634a0.json",
-          "sha256": "cf9483d37f51a2b76edc11959b70c08e110c2a6783bf9e28fdb1a8594cf634a0",
-          "size": 819
+          "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-ac68f28d3cd12c975bf4/9879b963f298493ee3b506f6932ecdb1020570ef381e75dc767304af281c9180.json",
+          "sha256": "9879b963f298493ee3b506f6932ecdb1020570ef381e75dc767304af281c9180",
+          "size": 1057
         },
         {
           "path": "config/apexmon/professor_knowledge.md",
@@ -3987,12 +3987,6 @@
           "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-c65d1e37e15ee4ad710d-r2/16d8f473c3748481be05c19db9ca43f870ba120a1b7979f3c91d77926afc1c25.jar",
           "sha256": "16d8f473c3748481be05c19db9ca43f870ba120a1b7979f3c91d77926afc1c25",
           "size": 398467
-        },
-        {
-          "path": "mods/apexmon-0.2.2.jar",
-          "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-c65d1e37e15ee4ad710d-r2/7c38a5586d53fcbc9707b5ec72d3bcf7323c9fec496b7d69c85d3875212db240.jar",
-          "sha256": "7c38a5586d53fcbc9707b5ec72d3bcf7323c9fec496b7d69c85d3875212db240",
-          "size": 4715210
         },
         {
           "path": "mods/architectury-13.0.11-fabric.jar",
@@ -4527,6 +4521,18 @@
           "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-c65d1e37e15ee4ad710d-r2/c93e9c866658bb752976c44414ca0e04fa90246060f114a183599abe1de4ca9e.zip",
           "sha256": "c93e9c866658bb752976c44414ca0e04fa90246060f114a183599abe1de4ca9e",
           "size": 167546
+        },
+        {
+          "path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+          "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-ac68f28d3cd12c975bf4/972a01592f670aa57f2dc2e3587a656b798106037468c61e4bfb49eba7d6ae36.jar",
+          "sha256": "972a01592f670aa57f2dc2e3587a656b798106037468c61e4bfb49eba7d6ae36",
+          "size": 5369475
+        },
+        {
+          "path": "mods/apexmon-0.4.0.jar",
+          "url": "https://github.com/Adrian999elpro/Alexverse/releases/download/alexverse-ac68f28d3cd12c975bf4/b58e11f23244ca706c6ff49f12690354b5e4b207e9d471a978c25edc159d4948.jar",
+          "sha256": "b58e11f23244ca706c6ff49f12690354b5e4b207e9d471a978c25edc159d4948",
+          "size": 5116975
         }
       ]
     }
